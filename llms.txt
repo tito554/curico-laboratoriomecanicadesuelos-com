@@ -1,0 +1,41 @@
+# Laboratoriomecanicadesuelos — Curicó
+
+> Geotechnical engineering services in Curicó, Chile.
+
+## Services
+- [Aislacion Sismica](https://curico.laboratoriomecanicadesuelos.com/aislacion-sismica/)
+- [Anclajes](https://curico.laboratoriomecanicadesuelos.com/anclajes/)
+- [Calicatas Exploratorias](https://curico.laboratoriomecanicadesuelos.com/calicatas-exploratorias/)
+- [Cbr Vial](https://curico.laboratoriomecanicadesuelos.com/cbr-vial/)
+- [Columnas Grava](https://curico.laboratoriomecanicadesuelos.com/columnas-grava/)
+- [Densidad Cono Arena](https://curico.laboratoriomecanicadesuelos.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://curico.laboratoriomecanicadesuelos.com/ensayo-cpt/)
+- [Excavaciones Profundas](https://curico.laboratoriomecanicadesuelos.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://curico.laboratoriomecanicadesuelos.com/excavaciones-subterraneo/)
+- [Exploracion](https://curico.laboratoriomecanicadesuelos.com/exploracion/)
+- [Geofisica](https://curico.laboratoriomecanicadesuelos.com/geofisica/)
+- [Geotecnia Vial](https://curico.laboratoriomecanicadesuelos.com/geotecnia-vial/)
+- [Granulometria](https://curico.laboratoriomecanicadesuelos.com/granulometria/)
+- [Laboratorio In Situ](https://curico.laboratoriomecanicadesuelos.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://curico.laboratoriomecanicadesuelos.com/laboratorio-lab/)
+- [Licuefaccion](https://curico.laboratoriomecanicadesuelos.com/licuefaccion/)
+- [Limites Atterberg](https://curico.laboratoriomecanicadesuelos.com/limites-atterberg/)
+- [Masw Vs30](https://curico.laboratoriomecanicadesuelos.com/masw-vs30/)
+- [Mejoramiento](https://curico.laboratoriomecanicadesuelos.com/mejoramiento/)
+- [Microzonificacion Sismica](https://curico.laboratoriomecanicadesuelos.com/microzonificacion-sismica/)
+- [Muros Contencion](https://curico.laboratoriomecanicadesuelos.com/muros-contencion/)
+- [Pavimento Flexible](https://curico.laboratoriomecanicadesuelos.com/pavimento-flexible/)
+- [Placa De Carga](https://curico.laboratoriomecanicadesuelos.com/placa-de-carga/)
+- [Sismica](https://curico.laboratoriomecanicadesuelos.com/sismica/)
+- [Sondaje Spt](https://curico.laboratoriomecanicadesuelos.com/sondaje-spt/)
+- [Taludes](https://curico.laboratoriomecanicadesuelos.com/taludes/)
+- [Tomografia Sismica](https://curico.laboratoriomecanicadesuelos.com/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://curico.laboratoriomecanicadesuelos.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://curico.laboratoriomecanicadesuelos.com/vibrocompactacion/)
+
+## Contact
+- Website: https://curico.laboratoriomecanicadesuelos.com/
+
+## About
+This site provides geotechnical engineering services in Curicó, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
